@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "@aerovato/operator-claude-code",
+  "version": "0.4.0",
+  "canonicalId": "npm:@aerovato/operator-claude-code@0.4.0",
+  "originRepo": "aerovato/operator-memory",
+  "sourceDigest": "sha256:888a05727974c96100e3a147e2fbd0f953ccdec410ab9dff24d35ee81867044d",
+  "candidateDigest": "sha256:3d7618f725c57615f6674935ae86fffd16f2286024e711a1ed4435594d120cef",
+  "updatedAt": "2026-12-19T20:16:01.629Z"
+}
